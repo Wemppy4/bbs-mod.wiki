@@ -12,6 +12,7 @@
 * Fixed incorrect axis/gizmo display for child models in bone tracks
 * Added an `Open Folder After Export` button to export settings
 * Background replaced with a new one
+* Bone tracks are now available in “Filter tracks...”
 
 # RU
 
@@ -28,3 +29,4 @@
 - Исправлено неправильное отображение осей/гизмо для дочерних моделей в костевых дорожках
 - Добавлена кнопка `Открыть папку после экспорта` в настройки экспорта
 - Фон заменен на новый
+- Костевые треки теперь есть в "Отфильтровать треки..."
