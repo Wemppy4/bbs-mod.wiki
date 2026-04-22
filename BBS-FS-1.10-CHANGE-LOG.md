@@ -15,3 +15,26 @@
 - Теперь, в редакторе формы открытой через панель "Морфинг", анимация отображается корректно
 - Возвращена кнопка "Выдать игроку" для предмета
 - Исправлены различные баги с PerLimb дорожками
+# EN
+
+## ➕ Additions
+
+* "Export Delay" feature
+* Added "Reset Layout" button for layout presets
+* Added tab system for the Movie Editor, Particle Editor, and Texture Editor
+* Added tab system for panels in layouts
+* Added "Resize Window When Exporting in World" setting — when exporting in-world is enabled, the window automatically resizes according to export settings
+* Added "Default Keyframe Shape" setting that defines the default keyframe shape
+
+## 🔄 Changes
+
+* Updated the "Process Recordings" panel to make applying different operations easier
+* Recordings panel split into two new panels: "Recordings" and "Recording Settings", now both displayed directly in the film editor
+
+## 🛠 Fixes
+
+* Fixed bug with "Default Local Transformation"
+* Fixed bugs with the Block/Item selection panel
+* Animation now displays correctly in the Shape Editor opened via the "Morphing" panel
+* Restored "Give to Player" button for items
+* Fixed various bugs with Per-Limb tracks
